@@ -1,0 +1,26 @@
+{
+  "name": "aurel-studio-demo",
+  "version": "1.0.0",
+  "description": "AUREL Studio - fictional luxury architecture & interior design website (demonstration project)",
+  "scripts": {
+    "start": "serve . -l 4173",
+    "images": "node scripts/generate-images.js",
+    "icons": "node scripts/build-icons.js",
+    "pages": "node scripts/build-pages.js",
+    "build": "npm run images && npm run icons && npm run pages",
+    "test": "node scripts/test-site.js",
+    "screenshots": "node scripts/capture-screenshots.js"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "lucide-static": "^1.89.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2",
+    "serve": "^14.2.8",
+    "sharp": "^0.35.6"
+  },
+  "private": true
+}

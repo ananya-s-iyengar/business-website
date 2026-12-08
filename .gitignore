@@ -1,0 +1,4 @@
+node_modules/
+.bob/
+*.log
+.DS_Store
